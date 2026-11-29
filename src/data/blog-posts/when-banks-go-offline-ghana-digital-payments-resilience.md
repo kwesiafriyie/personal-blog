@@ -5,9 +5,6 @@ publishDate: 29 November 2026
 description: "Recent disruptions to Ghana's digital banking channels raise important questions about payment infrastructure dependencies, GHIPSS, cybersecurity, transaction integrity and operational resilience."
 ---
 
-# When Banks Go Offline, How Resilient Is Ghana's Digital Payments Ecosystem?
-
-
 ![Digital Banking Service Disruption](/personal-blog/images/Digital-Banking-Service-Disruption.png)
 
 
