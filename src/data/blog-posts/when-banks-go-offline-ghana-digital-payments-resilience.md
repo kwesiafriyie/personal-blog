@@ -73,7 +73,7 @@ A typical banking transaction may involve:
 
 -   Digital banking applications and authentication services.
 -   API gateways and security controls.
--   Enterprise Service Buses and integration middleware.
+-   Integration middleware.
 -   Core banking platforms.
 -   External payment switches and clearing infrastructure.
 -   Recipient financial institutions.
@@ -245,7 +245,7 @@ available and trustworthy when individual components fail or come under
 attack.
 
 Ultimately, customers do not care whether a failed transaction
-originated from an API Gateway, an Enterprise Service Bus, a core
+originated from an API Gateway, a middleware, a core
 banking platform or an external payment switch.
 
 They care that their money is safe, their transactions are reliable and
@@ -262,7 +262,7 @@ cybersecurity and technology:
 -   Are our financial institutions sufficiently prepared for
     infrastructure failures?
 -   How should we balance customer convenience with stringent security
-    requirements?
+    needs?
 -   How much systemic dependency on shared payment infrastructure is
     acceptable?
 
