@@ -7,6 +7,10 @@ description: "Recent disruptions to Ghana's digital banking channels raise impor
 
 # When Banks Go Offline, How Resilient Is Ghana's Digital Payments Ecosystem?
 
+
+![Digital Banking Service Disruption](/personal-blog/images/Digital-Banking-Service-Disruption.png)
+
+
 -   A closer look at infrastructure dependencies, cybersecurity,
     transaction integrity and the balance between customer convenience
     and operational resilience.
