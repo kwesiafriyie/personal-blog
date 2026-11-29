@@ -1,7 +1,7 @@
 ---
 title: "When Banks Go Offline, How Resilient Is Ghana's Digital Payments Ecosystem?"
 slug: when-banks-go-offline-ghana-digital-payments-resilience
-publishDate: 29 November 2026
+publishDate: 28 November 2026
 description: "Recent disruptions to Ghana's digital banking channels raise important questions about payment infrastructure dependencies, GHIPSS, cybersecurity, transaction integrity and operational resilience."
 ---
 
